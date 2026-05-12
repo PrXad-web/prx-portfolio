@@ -1,19 +1,15 @@
-# Frostella
+# Pradeep Premium Portfolio
 
-A premium, responsive static website for Frostella, a Chennai ice cream boutique with the tagline "Crafting Happiness, One Scoop at a Time."
+A responsive, deployable personal portfolio website for Pradeep, a web designer, UI/UX designer, Figma designer, landing page specialist, and beginner front-end developer.
 
-## Run locally
+## Deploy
+
+This is a static website and can be deployed directly to Vercel.
+
+## Local Preview
+
+Open `index.html` in a browser, or run:
 
 ```bash
 npm run dev
 ```
-
-Open `http://127.0.0.1:4173`.
-
-## Deploy
-
-This project is deployable as a static site on Vercel. The root contains `index.html`, `styles.css`, `script.js`, and `vercel.json`.
-
-## Image sources
-
-The site uses remote professional photography from Unsplash and Pexels. It does not reference the previously provided Figma image assets.
